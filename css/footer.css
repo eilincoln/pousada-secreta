@@ -110,3 +110,39 @@
   flex-wrap: wrap;
   gap: 1rem;
 }
+
+.footer-developer {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+}
+
+.developer-links {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.developer-links a {
+  color: var(--color-accent);
+  font-weight: 500;
+  transition: var(--transition-default);
+}
+
+.developer-links a:hover {
+  color: var(--color-bg-white);
+  text-decoration: underline;
+}
+
+.developer-links .divider {
+  color: rgba(255, 255, 255, 0.3);
+}
+
+@media (max-width: 768px) {
+  .footer-bottom-content {
+    flex-direction: column;
+    text-align: center;
+    gap: 0.75rem;
+  }
+}
